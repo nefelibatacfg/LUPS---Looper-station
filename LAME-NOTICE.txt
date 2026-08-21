@@ -1,0 +1,15 @@
+LAME MP3 encoder - third-party components
+
+lame.exe and lame_enc.dll are prebuilt binaries of LAME 3.100.1 (64-bit,
+RareWares build from https://www.rarewares.org/mp3-lame-bundle.php).
+
+LAME is Free Software, licensed under the GNU Lesser General Public License
+version 2 or later (LGPL-2.0-or-later):
+  https://www.gnu.org/licenses/old-licenses/lgpl-2.0.html
+  https://lame.sourceforge.io/
+
+Upstream source code:
+  https://sourceforge.net/projects/lame/files/lame/3.100/
+
+These binaries are used only to encode the looper's saved takes to
+low-bitrate MP3 files; no modifications were made to them.
